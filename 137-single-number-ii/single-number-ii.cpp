@@ -1,0 +1,20 @@
+class Solution {
+public:
+    int singleNumber(vector<int>& nums) {
+        unordered_map<int,int>mp;
+        int n=nums.size();
+        for(int i=0;i<n;i++){
+            mp[nums[i]]++;
+        }
+        unordered_map<int,int>frequency;
+         for(auto x:mp){
+          frequency[x.second]++;
+         
+         if(x.second <2){
+            return x.first;
+         }
+        }
+      
+      return -1;
+    }
+};
