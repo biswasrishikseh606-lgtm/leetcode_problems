@@ -10,7 +10,7 @@ public:
          for(auto x:mp){
           frequency[x.second]++;
          
-         if(x.second <2){
+         if(x.second ==1){
             return x.first;
          }
         }
