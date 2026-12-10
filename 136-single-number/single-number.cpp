@@ -1,10 +1,11 @@
 class Solution {
 public:
     int singleNumber(vector<int>& nums) {
-     int ans=0;
-     for(int val:nums){
-        ans=ans^val;
-     }
-     return ans;
-   }
+        int n=nums.size();
+        int sum=0;
+            for(int i=0;i<n;i++){
+                sum=sum^nums[i];
+            }
+         return sum;
+    }
 };
