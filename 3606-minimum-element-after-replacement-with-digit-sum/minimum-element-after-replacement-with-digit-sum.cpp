@@ -13,11 +13,7 @@ public:
             }
             arr[i]=sum;
         }
-        for(int i=0;i<n;i++){
-            if(smallest>arr[i]){
-                smallest=arr[i];
-            }
-        }
-        return smallest;
+        sort(arr.begin(), arr.end());
+        return arr[0];
     }
 };
