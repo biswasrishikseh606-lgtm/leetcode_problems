@@ -6,10 +6,10 @@ public:
         int m = q.size();
        for(int i=0;i<m;i++){
          int count=0;
+        for(int j=0;j<n;j++){
             int radi = q[i][2];
             int x_axis = q[i][0];
             int y_axis = q[i][1];
-        for(int j=0;j<n;j++){
             int x = p[j][0];
             int y = p[j][1];
 
