@@ -1,0 +1,22 @@
+class Solution {
+public:
+    int numberOfMatches(int n) {
+        int matches;
+        int sum = 0;
+
+        while(n > 1) {
+            if(n % 2 == 0) {
+                matches = n / 2;
+                n = n / 2;
+                sum = sum + matches;
+            }
+            else {
+                matches = (n - 1) / 2;
+                n = (n - 1) / 2 + 1;
+                sum = sum + matches;
+            }
+        }
+
+        return sum;
+    }
+};
